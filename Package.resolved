@@ -14,8 +14,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/team-telnyx/telnyx-webrtc-ios.git",
       "state" : {
-        "revision" : "bb237c4103684b00864b616ebe9f46d9900bcb0b",
-        "version" : "2.4.0"
+        "revision" : "31597acb664290269c229acf59e00e3afd7e12d2",
+        "version" : "3.0.0"
       }
     },
     {

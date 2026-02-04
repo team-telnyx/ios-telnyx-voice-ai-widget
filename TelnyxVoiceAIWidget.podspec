@@ -23,5 +23,5 @@ Pod::Spec.new do |spec|
   spec.frameworks = "Foundation", "UIKit", "AVFoundation"
   spec.requires_arc = true
 
-  spec.dependency "TelnyxRTC", "2.4.0"
+  spec.dependency "TelnyxRTC", "3.0.0"
 end
