@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## [Unreleased]
+
+### Dependencies
+- **TelnyxRTC SDK**: Updated from 2.4.0 to 3.0.0
+  - Adds Trickle ICE support for faster connection establishment (opt-in via `useTrickleIce: true`)
+  - Adds push notification call decline flow (backward compatible)
+  - Adds missed call handling with automatic CallKit dismissal
+
 ## [1.2.0](https://github.com/team-telnyx/ios-telnyx-voice-ai-widget/releases/tag/1.2.0) (2025-12-02)
 
 ### Features
