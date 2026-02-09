@@ -13,7 +13,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/team-telnyx/telnyx-webrtc-ios.git", exact: "2.4.0")
+        .package(url: "https://github.com/team-telnyx/telnyx-webrtc-ios.git", from: "3.0.0")
     ],
     targets: [
         .target(
