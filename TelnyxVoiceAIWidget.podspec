@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name         = "TelnyxVoiceAIWidget"
-  spec.version      = "1.2.0"
+  spec.version      = "1.3.0"
   spec.summary      = "Telnyx Voice AI Widget SDK for iOS"
   spec.description  = <<-DESC
                       A comprehensive iOS SDK for integrating Telnyx Voice AI capabilities 
@@ -23,5 +23,5 @@ Pod::Spec.new do |spec|
   spec.frameworks = "Foundation", "UIKit", "AVFoundation"
   spec.requires_arc = true
 
-  spec.dependency "TelnyxRTC", "2.4.0"
+  spec.dependency "TelnyxRTC", "3.0.0"
 end
